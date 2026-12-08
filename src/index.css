@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #F7BA8A;
+  --color-on-primary: #2F1500;
+  --color-primary-container: #D99F71;
+  --color-on-primary-container: #17120F;
+  --color-secondary: #E1C0A9;
+  --color-on-secondary: #291809;
+  --color-surface: #120D0A;
+  --color-surface-container-low: #1B1410;
+  --color-surface-container: #241B15;
+  --color-surface-container-high: #2E231C;
+  --color-on-surface: #F2E6DE;
+  --color-on-surface-variant: #A8988C;
+  --color-outline: #83746A;
+  --color-outline-variant: #3D2F26;
+
+  --font-display: "Noto Sans TC", sans-serif;
+  --font-headline: "Noto Sans TC", sans-serif;
+  --font-title: "Noto Sans TC", sans-serif;
+  --font-body: "Noto Sans TC", sans-serif;
+  --font-label: "JetBrains Mono", monospace;
+
+  --radius-sm: 8px;
+  --radius-DEFAULT: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 20px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+}
+
+@layer base {
+  html {
+    background-color: #120D0A;
+    color: #F2E6DE;
+    scroll-behavior: smooth;
+  }
+
+  .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+    user-select: none;
+  }
+}
+
+.text-display-lg {
+  font-size: 44px;
+  line-height: 52px;
+  letter-spacing: 1.5px;
+  font-weight: 900;
+}
+
+.text-display-lg-mobile {
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: 1px;
+  font-weight: 900;
+}
+
+.text-headline-md {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.text-title-md {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.25px;
+  font-weight: 700;
+}
+
+.text-body-md {
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0.25px;
+  font-weight: 400;
+}
+
+.text-body-sm {
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0.25px;
+  font-weight: 400;
+}
+
+.text-label-md {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.text-label-sm {
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

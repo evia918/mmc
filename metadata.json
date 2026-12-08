@@ -1,0 +1,6 @@
+{
+  "name": "十二席拉麵 — Midnight Ramen Sanctuary",
+  "description": "台中巷弄裡只有 12 個座位的深夜拉麵店，提供招牌拉麵、深夜小食、配料飲品菜單與即時座位資訊。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

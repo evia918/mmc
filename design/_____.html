@@ -1,0 +1,282 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>十二席拉麵 — Midnight Ramen Sanctuary</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1a23d5f0194022ff===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F7BA8A',
+        'on-primary': '#2F1500',
+        'primary-container': '#D99F71',
+        'on-primary-container': '#17120F',
+        'secondary': '#E1C0A9',
+        'on-secondary': '#291809',
+        'surface': '#120D0A',
+        'surface-container-low': '#1B1410',
+        'surface-container': '#241B15',
+        'surface-container-high': '#2E231C',
+        'on-surface': '#F2E6DE',
+        'on-surface-variant': '#A8988C',
+        'outline': '#83746A',
+        'outline-variant': '#3D2F26',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans TC"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '1.5px', fontWeight: '900' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '1px', fontWeight: '900' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&amp;family=Noto+Sans+TC:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen w-full max-w-md mx-auto px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+
+    <!-- Top Navigation Header -->
+    <header class="flex items-center justify-between py-gutter-xs">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-0.5 h-5 bg-primary rounded-full inline-block" aria-hidden="true"></span>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">全席拉麵</span>
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-icon -->
+        <button id="notify-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="營業通知" class="inline-flex items-center justify-center w-10 h-10 bg-surface-container-low border border-outline-variant text-on-surface rounded-sm transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+        </button>
+        <div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant bg-surface-container-low shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJtp1UMwne0euSA5LFTJD74lhzpHhAP10yhAWyaocqhJCOQjh7gb44XNRa7AsLYwu2HHPJEYVeixvag2VpOO5T-gBiU7ib2m-CzlIlJ2jgz7vHmnalvr2A9UfecW6NWnhzo-Uf6RddHoALerTWzw5siYpdo3zh69p6gvBWroGKRsl8TTRe-TCZ_UYadMXrhHt-uROh8Clphh1dDiipiG-qusKkidvBNuZKWktikuWzkesW6D51TA" alt="十二席拉麵徽章" class="w-full h-full object-cover" data-stitch-original-src="9ce28239fdd70fe5===../../images/brand_emblem.jpg">
+        </div>
+      </div>
+    </header>
+
+    <!-- Live Notice Toast (hidden by default) -->
+    <div id="notify-toast" role="status" class="hidden bg-surface-container border border-primary rounded-md px-gutter-md py-gutter-sm text-body-sm text-on-surface flex items-center justify-between gap-gutter-sm">
+      <span data-design-text-token="body-sm">今晚 21:00 準時開門，現場候位請至巷口登記。</span>
+      <button type="button" id="notify-close" aria-label="關閉通知" class="text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <main class="flex flex-col gap-section">
+
+      <!-- Hero Card -->
+      <!-- COMPONENT: card-action -->
+      <section aria-label="店鋪概覽" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-xl flex flex-col items-center text-center gap-gutter-lg">
+        <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant">
+          <!-- COMPONENT: badge-dot -->
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="營業中" class="w-2 h-2 rounded-full bg-primary inline-block shrink-0"></span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">今日營業中 · 即時剩餘 1 席</span>
+        </div>
+
+        <header class="flex flex-col items-center gap-gutter-sm">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-primary text-balance">十二席拉麵</h1>
+          <div class="flex items-center justify-center gap-gutter-sm">
+            <span class="w-0.5 h-4 bg-primary rounded-full inline-block shrink-0" aria-hidden="true"></span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant italic text-pretty">台中巷弄裡只有 12 個座位的深夜拉麵店</p>
+          </div>
+        </header>
+
+        <footer class="w-full">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="https://maps.google.com/?q=台中市西區精誠路12巷12號" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary font-body text-label-md px-gutter-xl py-gutter-md rounded-md transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">map</span>
+            <span data-design-text-token="label-md">開啟地圖導航</span>
+          </a>
+        </footer>
+      </section>
+
+      <!-- Signature Menu Section -->
+      <section aria-labelledby="menu-heading" class="flex flex-col gap-gutter-lg">
+        <div class="flex items-baseline justify-between gap-gutter-md">
+          <h2 id="menu-heading" data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">招牌菜單</h2>
+          <!-- COMPONENT: typography-label -->
+          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">SIGNATURE SELECTIONS</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-xl">
+
+          <!-- Menu Item 1 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute -top-3 right-4 z-10 inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md tabular-nums">
+              <span data-design-text-token="label-md">NT$ 320</span>
+            </span>
+            <div class="overflow-hidden rounded-md bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBG2Vp57-HnX6RSKGDIpp0-o9tS-UmqgVCnD098-pEh2XxPFTW38D1Vfdm_eX-lUwpwOuVv11tc_RGMh6Ob_FZGE7fYNNMFMfZsrNiHIQLwkzebQ47OP8U-BtyS5zmu7kTqKpWoc6dDvIvjgIuc2GfQ8VdGdMEwwfXcgzfLBbC62rVzuoJtIO9VDRRcqrFlPViEvbiw6r9VBeH6IKImit7ui4hEmBdxg0s0TItdrK_GJXUv72Z-iOEd" alt="琥珀特濃豚骨拉麵" class="w-full aspect-video object-cover" data-stitch-original-src="c4edb2dfb724b04e===../../images/ramen_tonkotsu.jpg">
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">琥珀特濃豚骨拉麵</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">12小時慢熬濃醇豚骨，炙燒叉燒、特製溏心蛋。</p>
+            </header>
+          </article>
+
+          <!-- Menu Item 2 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute -top-3 right-4 z-10 inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md tabular-nums">
+              <span data-design-text-token="label-md">NT$ 360</span>
+            </span>
+            <div class="overflow-hidden rounded-md bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBDhybOG66ESbF9uRf_VqljtRLUapuAI2PnAF1PaHtMSulGQ_8fB783ms9q60ObPLIKGkFHheO9tZgZfFW6myUA9BpflYDhIkFW66KdHVzYme8ITyE79b_wRHPgOAWDGUZmV_oWGqNo77MQP4UbiQv6qJe4SZ4XEA4k1vRdinxkC5erpxwXUjqe5ztAP61F7UfOeY4sP0YBuJEk8N6G-Vy6R4GJ_K4Szlj_hP6UlIkE5_6XtxSZNvbJOQ4-T0" alt="黑蒜香油極濃拉麵" class="w-full aspect-video object-cover" data-stitch-original-src="a616607daafd034a===../../images/ramen_black_garlic.jpg">
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">黑蒜香油極濃拉麵</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">手作黑蒜油交織濃厚豚骨，香氣層次深邃。</p>
+            </header>
+          </article>
+
+          <!-- Menu Item 3 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute -top-3 right-4 z-10 inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md tabular-nums">
+              <span data-design-text-token="label-md">NT$ 350</span>
+            </span>
+            <div class="overflow-hidden rounded-md bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBic57bA2KMh_UPwRAd-hBwI2tyXhOBxzIRVAWgpVhSIvIQ5GA6KWHMZzU70N9258qAnowJeyh0eP2BaPKPHgeVhkwlEHZ9XzVFXj6jc66-xHMYgPcmfpfJ3Pn0u2AF9csiWWd-lhbUwXxjpfdxp5H-LHzn4ui2ZZMWrfwdKZo8ILq-f4tztLgJHNRp0y9KlWZGzVWXSFLMCoHbak-PxofF0l1kL-eXsZ74Y298G4SgK2L3dpyt9fbXhQ" alt="山椒辛味噌拉麵" class="w-full aspect-video object-cover" data-stitch-original-src="0cb5c462ff7c8acb===../../images/ramen_spicy_miso.jpg">
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">山椒辛味噌拉麵</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">特選青花椒與赤味噌，溫潤辛香暖胃。</p>
+            </header>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Chef's Note Section -->
+      <section aria-labelledby="chef-note-heading">
+        <div class="relative overflow-hidden bg-surface-container-low border border-primary rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm text-primary">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">edit_note</span>
+            <h2 id="chef-note-heading" data-design-text-token="title-md" class="font-title text-title-md text-primary">店主的話</h2>
+          </div>
+
+          <div class="flex items-stretch gap-gutter-md relative z-10">
+            <span class="w-0.5 bg-outline-variant rounded-full shrink-0" aria-hidden="true"></span>
+            <!-- COMPONENT: typography-body -->
+            <blockquote data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">「深夜 21:00，暖黃燈火亮起。在這個僅有 12 個座位的吧台前，我們用一碗傾注全心的拉麵，溫柔承接你一日的疲憊。」</blockquote>
+          </div>
+
+          <p data-design-text-token="body-sm" class="text-right font-body text-body-sm text-primary relative z-10">— 十二席主廚</p>
+
+          <!-- Subtle decorative ramen spoon watermark -->
+          <svg aria-hidden="true" viewBox="0 0 120 120" class="absolute -bottom-3 -right-2 w-28 h-28 text-primary opacity-10 pointer-events-none" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M40 35c0-8 6-14 6-22M56 35c0-8 6-14 6-22M72 35c0-8 6-14 6-22"></path>
+            <path d="M26 52c0 22 14 38 34 38s34-16 34-38H26z"></path>
+            <path d="M94 52c8 0 14-8 14-20"></path>
+          </svg>
+        </div>
+      </section>
+
+      <!-- Store Info Section -->
+      <section aria-label="營業與交通資訊">
+        <div class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded-sm bg-surface-container border border-outline-variant flex items-center justify-center shrink-0 text-primary">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">schedule</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">營業時間</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">週一至週六 21:00 - 02:00（每週日公休）</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-10 h-10 rounded-sm bg-surface-container border border-outline-variant flex items-center justify-center shrink-0 text-primary">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">location_on</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">店鋪地址</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">台中市西區精誠路 12 巷 12 號</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="pt-gutter-md pb-gutter-xl text-center flex flex-col items-center gap-gutter-xs">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">COPYRIGHT © 2025 十二席拉麵</p>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">MIDNIGHT RAMEN SANCTUARY.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var notifyBtn = document.getElementById('notify-btn');
+      var notifyToast = document.getElementById('notify-toast');
+      var notifyClose = document.getElementById('notify-close');
+
+      if (notifyBtn && notifyToast) {
+        notifyBtn.addEventListener('click', function () {
+          notifyToast.classList.toggle('hidden');
+        });
+      }
+      if (notifyClose && notifyToast) {
+        notifyClose.addEventListener('click', function () {
+          notifyToast.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
